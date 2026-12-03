@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "level": 4,
+  "title": "Layout Lab",
+  "subtitle": "Flex, center and line up your tiles.",
+  "boxes": [
+    {
+      "id": "mbox5",
+      "title": "Full Width",
+      "teaser": "Stretch and size the panel.",
+      "brief": "The panel is too narrow. Make it full width and 240px tall using Internal CSS.",
+      "clue": "In a <style> block in index.html (internal CSS): set width 100% and height 240px on #panel.",
+      "instructions": [
+        "Use Internal CSS.",
+        "Target #panel.",
+        "Make it full width.",
+        "Make it 240px tall."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <section class=\"card\" id=\"panel\">\n    <p class=\"eyebrow\">LEVEL 4 \u00b7 TILE 05</p>\n    <h2>Full width</h2>\n  </section>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  min-height: 100vh;\n  padding: 40px 20px;\n  box-sizing: border-box;\n  background-color: #EAF6FF;\n}\n\n.card {\n  margin: 0 auto;\n  padding: 24px;\n  background-color: #FFFFFF;\n  border-radius: 20px;\n  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);\n}\n\n.eyebrow {\n  margin: 0 0 10px;\n  color: #008000;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\nh2 {\n  margin: 0;\n  color: #2B1A0F;\n}",
+      "checks": [
+        {
+          "id": "panel-width",
+          "label": "Panel is full width",
+          "selector": "#panel",
+          "property": "width",
+          "expected": "100%",
+          "source": "internal"
+        },
+        {
+          "id": "panel-height",
+          "label": "Panel is 240px tall",
+          "selector": "#panel",
+          "property": "height",
+          "expected": "240px"
+        }
+      ]
+    },
+    {
+      "id": "mbox6",
+      "title": "Fade Overlay",
+      "teaser": "A dark overlay is far too strong.",
+      "brief": "The dark overlay is too strong. Make it black at half strength using Inline CSS.",
+      "clue": "With INLINE CSS (a style=\"\" attribute): add style=\"background-color: black; opacity: 0.5;\" to the .overlay element.",
+      "instructions": [
+        "Use Inline CSS.",
+        "Target .overlay.",
+        "Make the background black.",
+        "Make it half see-through."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <div class=\"overlay\">\n    <h2>Overlay</h2>\n  </div>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  min-height: 100vh;\n  padding: 40px 20px;\n  box-sizing: border-box;\n  background-color: #EAF6FF;\n}\n\n.overlay {\n  padding: 40px;\n  color: #FFFFFF;\n  border-radius: 16px;\n}\n\nh2 {\n  margin: 0;\n}",
+      "checks": [
+        {
+          "id": "overlay-bg",
+          "label": "Overlay is black",
+          "selector": ".overlay",
+          "property": "background-color",
+          "expected": "#000000",
+          "source": "inline"
+        },
+        {
+          "id": "overlay-opacity",
+          "label": "Overlay is half faded",
+          "selector": ".overlay",
+          "property": "opacity",
+          "expected": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "mbox1",
+      "title": "Flex Row",
+      "teaser": "The chips are stacked one under the other.",
+      "brief": "The chips are in a column. Put them in a row and center their text using Inline CSS.",
+      "clue": "With INLINE CSS (a style=\"\" attribute): add style=\"display: flex;\" to the <div id=\"row\"> tag, then center .chip text.",
+      "instructions": [
+        "Use Inline CSS.",
+        "Target #row.",
+        "Put the items in a row.",
+        "Target .chip.",
+        "Center the text."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <div class=\"row\" id=\"row\">\n    <div class=\"chip\">One</div>\n    <div class=\"chip\">Two</div>\n    <div class=\"chip\">Three</div>\n  </div>\n  <p class=\"lead\">Turn the row into a flex row.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #F3E4C8;\n  border-radius: 20px;\n}\n\n.row {\n  gap: 10px;\n}\n\n.chip {\n  padding: 10px 16px;\n  background-color: #FFFFFF;\n  color: #2B1A0F;\n  border-radius: 999px;\n  font-weight: 700;\n}\n\n.lead {\n  margin: 16px 0 0;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "row-flex",
+          "label": "Row uses flex display",
+          "selector": "#row",
+          "property": "display",
+          "expected": "flex",
+          "source": "inline"
+        },
+        {
+          "id": "chip-center",
+          "label": "Chip text is centered",
+          "selector": ".chip",
+          "property": "text-align",
+          "expected": "center"
+        }
+      ]
+    },
+    {
+      "id": "mbox3",
+      "title": "Flex & Pills",
+      "teaser": "Line the chips up and round them.",
+      "brief": "The chips are stacked. Put them in a row and make them pills using External CSS.",
+      "clue": "In styles.css (external CSS): set display flex on #row and border-radius 999px on .chip.",
+      "instructions": [
+        "Use External CSS.",
+        "Target #row.",
+        "Put the items in a row.",
+        "Target .chip.",
+        "Make it a pill."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <div class=\"row\" id=\"row\">\n    <div class=\"chip\">One</div>\n    <div class=\"chip\">Two</div>\n  </div>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #F3E4C8;\n  border-radius: 20px;\n}\n\n.row {\n  gap: 10px;\n}\n\n.chip {\n  padding: 10px 16px;\n  background-color: #FFFFFF;\n  color: #2B1A0F;\n  font-weight: 700;\n}",
+      "checks": [
+        {
+          "id": "row-flex",
+          "label": "Row uses flex display",
+          "selector": "#row",
+          "property": "display",
+          "expected": "flex",
+          "source": "external"
+        },
+        {
+          "id": "chip-pill",
+          "label": "Chips are pills",
+          "selector": ".chip",
+          "property": "border-radius",
+          "expected": "999px"
+        }
+      ]
+    },
+    {
+      "id": "mbox2",
+      "title": "Centered Text",
+      "teaser": "Everything hugs the left wall.",
+      "brief": "The text is on the left. Center the title and the lead line using External CSS.",
+      "clue": "In styles.css (external CSS): set text-align center on #title and .lead.",
+      "instructions": [
+        "Use External CSS.",
+        "Target #title.",
+        "Center the text.",
+        "Do the same for .lead."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <h1 id=\"title\">Center me</h1>\n  <p class=\"lead\">Text-align moves text to the middle.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#title {\n  margin: 0 0 10px;\n  font-size: 34px;\n  color: #2B1A0F;\n}\n\n.lead {\n  margin: 0;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "title-center",
+          "label": "Title is centered",
+          "selector": "#title",
+          "property": "text-align",
+          "expected": "center",
+          "source": "external"
+        },
+        {
+          "id": "lead-center",
+          "label": "Lead is centered",
+          "selector": ".lead",
+          "property": "text-align",
+          "expected": "center"
+        }
+      ]
+    },
+    {
+      "id": "mbox4",
+      "title": "Right Align",
+      "teaser": "Push the text to the right wall.",
+      "brief": "The text is on the left. Push the title and the lead line to the right using Internal CSS.",
+      "clue": "In a <style> block in index.html (internal CSS): set text-align right on #title and .lead.",
+      "instructions": [
+        "Use Internal CSS.",
+        "Target #title.",
+        "Push the text to the right.",
+        "Do the same for .lead."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <h1 id=\"title\">Right side</h1>\n  <p class=\"lead\">This text should hug the right wall.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#title {\n  margin: 0 0 10px;\n  font-size: 34px;\n  color: #2B1A0F;\n}\n\n.lead {\n  margin: 0;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "title-right",
+          "label": "Title is right aligned",
+          "selector": "#title",
+          "property": "text-align",
+          "expected": "right",
+          "source": "internal"
+        },
+        {
+          "id": "lead-right",
+          "label": "Lead is right aligned",
+          "selector": ".lead",
+          "property": "text-align",
+          "expected": "right"
+        }
+      ]
+    }
+  ]
+}

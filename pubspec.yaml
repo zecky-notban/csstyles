@@ -1,0 +1,110 @@
+name: css_mystery_game
+description: "An offline mystery-tile coding game for learning HTML and CSS."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management and dependency injection.
+  flutter_riverpod: ^3.4.3
+  # Declarative navigation and route guards.
+  go_router: ^18.1.2
+  # Typed local SQLite database.
+  drift: ^2.35.3
+  # Declared explicitly so the bundled native SQLite build stays under our
+  # control (Drift uses it through NativeDatabase).
+  sqlite3: ^3.8.0
+  # App-private storage directory (database, editor journals).
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  # Single WebView API for Android, iOS, and Windows (WebView2).
+  webview_all: ^1.4.12
+  # WebView Flutter API.
+  webview_flutter: ^4.14.1
+  # HTML parsing and sanitisation for the isolated preview.
+  html: ^0.15.5
+  # Content hashing for challenge seeding.
+  crypto: ^3.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  # Drift code generation only (no Freezed/JSON/Riverpod codegen).
+  drift_dev: ^2.35.2
+  build_runner: ^2.17.1
+  mocktail: ^1.0.5
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Challenge content is added by the project owner without touching Dart code.
+    # Declaring each level directory keeps discovery predictable.
+    - assets/challenges/level_1/
+    - assets/challenges/level_2/
+    - assets/challenges/level_3/
+    - assets/challenges/level_4/
+    - assets/challenges/level_5/
+    - assets/challenges/level_6/
+    - assets/icons/
+    - assets/images/
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

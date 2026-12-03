@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "level": 2,
+  "title": "Bigger & Bolder",
+  "subtitle": "Control the size, weight and spacing of your text.",
+  "boxes": [
+    {
+      "id": "mbox2",
+      "title": "Bold & Italic",
+      "teaser": "One line should shout, another should lean.",
+      "brief": "Every line looks the same. Make the lead sentence bold and the note italic using Inline CSS.",
+      "clue": "With INLINE CSS (a style=\"\" attribute): add style=\"font-weight: 700;\" to the #lead element and style=\"font-style: italic;\" to the .note element.",
+      "instructions": [
+        "Use Inline CSS.",
+        "Target #lead.",
+        "Make the text bold.",
+        "Target .note.",
+        "Make the text italic."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <p class=\"eyebrow\">LEVEL 2 \u00b7 TILE 02</p>\n  <p class=\"lead\" id=\"lead\">Make this sentence bold.</p>\n  <p class=\"note\">A normal-weight note stays the same until you style it.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#lead {\n  margin: 0 0 12px;\n  font-size: 20px;\n  color: #2B1A0F;\n}\n\n.note {\n  margin: 0;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "lead-weight",
+          "label": "Lead sentence is bold",
+          "selector": "#lead",
+          "property": "font-weight",
+          "expected": "700",
+          "source": "inline"
+        },
+        {
+          "id": "note-style",
+          "label": "Note is italic",
+          "selector": ".note",
+          "property": "font-style",
+          "expected": "italic"
+        }
+      ]
+    },
+    {
+      "id": "mbox4",
+      "title": "Line Height",
+      "teaser": "The lines are cramped.",
+      "brief": "The text is cramped. Give the lead line more room and make the note smaller using Internal CSS.",
+      "clue": "In a <style> block in index.html (internal CSS): set line-height 1.8 on .lead and font-size 14px on .note.",
+      "instructions": [
+        "Use Internal CSS.",
+        "Target .lead.",
+        "Make the line spacing 1.8.",
+        "Target .note.",
+        "Make the text 14px."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <h1 id=\"title\">Readable text</h1>\n  <p class=\"lead\">Line height controls the space between lines.</p>\n  <p class=\"note\">Small note.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#title {\n  margin: 0 0 10px;\n  font-size: 34px;\n  color: #2B1A0F;\n}\n\n.lead {\n  margin: 0 0 10px;\n  font-size: 18px;\n  color: #a52a2a;\n}\n\n.note {\n  margin: 0;\n  color: #8A8DA3;\n}",
+      "checks": [
+        {
+          "id": "lead-line",
+          "label": "Lead line height is 1.8",
+          "selector": ".lead",
+          "property": "line-height",
+          "expected": "1.8",
+          "source": "internal"
+        },
+        {
+          "id": "note-size",
+          "label": "Note is 14px",
+          "selector": ".note",
+          "property": "font-size",
+          "expected": "14px"
+        }
+      ]
+    },
+    {
+      "id": "mbox3",
+      "title": "Letter Spacing",
+      "teaser": "The letters are crushed together.",
+      "brief": "The letters look cramped. Add 3px space between the letters in #kicker and make #title uppercase using Internal CSS.",
+      "clue": "In a <style> block in index.html (internal CSS): set letter-spacing 3px on #kicker and text-transform uppercase on #title.",
+      "instructions": [
+        "Use Internal CSS.",
+        "Target #kicker.",
+        "Add 3px space between the letters.",
+        "Target #title.",
+        "Make the text uppercase."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <p class=\"eyebrow\" id=\"kicker\">LEVEL 2 \u00b7 TILE 03</p>\n  <h1 id=\"title\">spaced out</h1>\n  <p class=\"lead\">Letter spacing spreads the letters apart.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#kicker {\n  color: #E58A00;\n  font-size: 14px;\n  font-weight: 700;\n}\n\n#title {\n  margin: 0 0 12px;\n  font-size: 36px;\n  color: #2B1A0F;\n}\n\n.lead {\n  margin: 0;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "kicker-spacing",
+          "label": "Kicker has 3px letter spacing",
+          "selector": "#kicker",
+          "property": "letter-spacing",
+          "expected": "3px",
+          "source": "internal"
+        },
+        {
+          "id": "title-uppercase",
+          "label": "Title is uppercase",
+          "selector": "#title",
+          "property": "text-transform",
+          "expected": "uppercase"
+        }
+      ]
+    },
+    {
+      "id": "mbox5",
+      "title": "Font Family",
+      "teaser": "Change the font and lean a line.",
+      "brief": "The page looks plain. Give the stage a serif font and make the lead line italic using External CSS.",
+      "clue": "In styles.css (external CSS): set font-family serif on .stage and font-style italic on .lead.",
+      "instructions": [
+        "Use External CSS.",
+        "Target .stage.",
+        "Use a serif font.",
+        "Target .lead.",
+        "Make the text italic."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <h1 id=\"title\">Font family</h1>\n  <p class=\"lead\">This line should lean.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#title {\n  margin: 0 0 10px;\n  font-size: 34px;\n  color: #2B1A0F;\n}\n\n.lead {\n  margin: 0;\n  font-size: 18px;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "stage-font",
+          "label": "Stage uses a serif font",
+          "selector": ".stage",
+          "property": "font-family",
+          "expected": "serif",
+          "source": "external"
+        },
+        {
+          "id": "lead-italic",
+          "label": "Lead is italic",
+          "selector": ".lead",
+          "property": "font-style",
+          "expected": "italic"
+        }
+      ]
+    },
+    {
+      "id": "mbox1",
+      "title": "Font Size",
+      "teaser": "The title is tiny.",
+      "brief": "The title is too small. Make the title 40px and the lead line 20px using External CSS.",
+      "clue": "In styles.css (external CSS): set font-size 40px on #title and 20px on .lead.",
+      "instructions": [
+        "Use External CSS.",
+        "Target #title.",
+        "Make the text 40px.",
+        "Target .lead.",
+        "Make the text 20px."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <p class=\"eyebrow\">LEVEL 2 \u00b7 TILE 01</p>\n  <h1 id=\"title\">Make me huge</h1>\n  <p class=\"lead\">Font size changes how big the words are.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#title {\n  margin: 0 0 12px;\n  color: #2B1A0F;\n}\n\n.lead {\n  margin: 0;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "title-size",
+          "label": "Title is 40px",
+          "selector": "#title",
+          "property": "font-size",
+          "expected": "40px",
+          "source": "external"
+        },
+        {
+          "id": "lead-size",
+          "label": "Lead line is 20px",
+          "selector": ".lead",
+          "property": "font-size",
+          "expected": "20px"
+        }
+      ]
+    },
+    {
+      "id": "mbox6",
+      "title": "Center Text",
+      "teaser": "Everything hugs the left wall.",
+      "brief": "The text is stuck on the left. Center the title and the lead line using Inline CSS.",
+      "clue": "With INLINE CSS (a style=\"\" attribute): add style=\"text-align: center;\" to the #title and the .lead elements.",
+      "instructions": [
+        "Use Inline CSS.",
+        "Target #title.",
+        "Center the text.",
+        "Do the same for .lead."
+      ],
+      "starterHtml": "<main class=\"stage\">\n  <h1 id=\"title\">Center me</h1>\n  <p class=\"lead\">Text-align moves text to the middle.</p>\n</main>",
+      "starterCss": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n}\n\n.stage {\n  max-width: 560px;\n  margin: 40px auto;\n  padding: 32px;\n  background-color: #FFF8E7;\n  border-radius: 20px;\n}\n\n.eyebrow {\n  margin: 0 0 12px;\n  color: #E58A00;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.14em;\n}\n\n#title {\n  margin: 0 0 10px;\n  font-size: 34px;\n  color: #2B1A0F;\n}\n\n.lead {\n  margin: 0;\n  color: #a52a2a;\n}",
+      "checks": [
+        {
+          "id": "title-center",
+          "label": "Title is centered",
+          "selector": "#title",
+          "property": "text-align",
+          "expected": "center",
+          "source": "inline"
+        },
+        {
+          "id": "lead-center",
+          "label": "Lead is centered",
+          "selector": ".lead",
+          "property": "text-align",
+          "expected": "center"
+        }
+      ]
+    }
+  ]
+}

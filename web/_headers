@@ -1,0 +1,6 @@
+# Correct MIME types for the WASM database files.
+/sqlite3.wasm
+  Content-Type: application/wasm
+
+/drift_worker.js
+  Content-Type: text/javascript; charset=utf-8

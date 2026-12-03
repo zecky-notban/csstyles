@@ -1,0 +1,26 @@
+# This file configures the analyzer and the lint rules for this project.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - windows/**
+    - lib/**/*.g.dart
+    - test/**/*.mocks.dart
+    - web/**
+    - macos/**
+    - linux/**
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_print: true
+    prefer_single_quotes: true
+    require_trailing_commas: true
+    unawaited_futures: true

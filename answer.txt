@@ -1,0 +1,581 @@
+MYSTERY TILES  -  ANSWER KEY
+Teacher PIN: 731905
+
+How to pass: a box passes only when ALL its requirements are met.
+Colors work as a name (red) or a hex code - either passes.
+XP: +5 the first time the very first tile is opened, +5 for each tile's
+first solve, and +5 more every time 3 tiles have been solved (25 XP after
+the first 3 tiles, then 20 XP for each next group of 3).
+Reopening or replaying a solved tile never pays XP again.
+Achievements are badges only; they never award XP.
+Achievement: Hex Master - solve 6 tiles using hex colors.
+Each box lists the QUESTION the student sees, then the exact ANSWER.
+Boxes shuffle every time a level is opened, so match each box by its
+TITLE instead of its position.
+
+CLUES: each clue costs 20 XP. The first clue for a property adds that bare
+property inside the correct rule - for example, for #badge it adds
+  #badge {
+    color: ;
+  }
+Once every tested property is in the code, the clue button offers an
+example value for each property, which fills in the expected value - for
+example color: ; becomes color: red;. A box has at most one property clue
+and one value clue per unique CSS property its checks test (so most boxes
+offer 4 clues, or 2 when both checks use the same property). Re-opening a
+bought clue is free and restores any missing clue lines after a reset.
+Clue purchases stop once the box passes.
+
+============================================================
+LEVEL 1  -  Color Code
+============================================================
+
+BOX: Badge Color
+  QUESTION: The badge is hard to see. Give it a green background and white text using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #badge.
+    - Make the text white.
+    - Make the background green.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #badge {
+      color: #ffffff;
+      background-color: #008000;
+    }
+
+BOX: Font Color
+  QUESTION: The words are hard to read. Make the main paragraph and the small note red using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #mystery-copy.
+    - Make the text red.
+    - Do the same for #note-copy.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #mystery-copy {
+      color: #ff0000;
+    }
+    #note-copy {
+      color: #ff0000;
+    }
+
+BOX: Card Background
+  QUESTION: The card looks plain. Give it an orange background and rounded corners using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #card.
+    - Make the background orange.
+    - Round the corners by 20px.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #card {
+      background-color: #ffa500;
+      border-radius: 20px;
+    }
+
+BOX: Button Colors
+  QUESTION: The button is hard to see. Give it a red background and white text using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target #cta.
+    - Make the background red.
+    - Make the text white.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#cta":
+      style="background-color: #ff0000; color: #ffffff;"
+
+BOX: Background Color
+  QUESTION: The page looks empty. Make the page and the stage navy using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target the page (body).
+    - Make the background navy.
+    - Do the same for #stage.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #stage {
+      background-color: #000080;
+    }
+    body {
+      background-color: #000080;
+    }
+
+BOX: Heading Color
+  QUESTION: The title is hard to read. Make both headings yellow using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    [Both headings, one color]
+    - Target #main-title.
+    - Make the text yellow.
+    - Do the same for #sub-title.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#main-title":
+      style="color: #ffff00;"
+    Element matching "#sub-title":
+      style="color: #ffff00;"
+
+============================================================
+LEVEL 2  -  Bigger & Bolder
+============================================================
+
+BOX: Bold & Italic
+  QUESTION: Every line looks the same. Make the lead sentence bold and the note italic using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target #lead.
+    - Make the text bold.
+    - Target .note.
+    - Make the text italic.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#lead":
+      style="font-weight: 700;"
+    Element matching ".note":
+      style="font-style: italic;"
+
+BOX: Line Height
+  QUESTION: The text is cramped. Give the lead line more room and make the note smaller using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target .lead.
+    - Make the line spacing 1.8.
+    - Target .note.
+    - Make the text 14px.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    .lead {
+      line-height: 1.8;
+    }
+    .note {
+      font-size: 14px;
+    }
+
+BOX: Letter Spacing
+  QUESTION: The letters look cramped. Add 3px space between the letters in #kicker and make #title uppercase using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #kicker.
+    - Add 3px space between the letters.
+    - Target #title.
+    - Make the text uppercase.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #kicker {
+      letter-spacing: 3px;
+    }
+    #title {
+      text-transform: uppercase;
+    }
+
+BOX: Font Family
+  QUESTION: The page looks plain. Give the stage a serif font and make the lead line italic using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target .stage.
+    - Use a serif font.
+    - Target .lead.
+    - Make the text italic.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    .stage {
+      font-family: serif;
+    }
+    .lead {
+      font-style: italic;
+    }
+
+BOX: Font Size
+  QUESTION: The title is too small. Make the title 40px and the lead line 20px using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #title.
+    - Make the text 40px.
+    - Target .lead.
+    - Make the text 20px.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #title {
+      font-size: 40px;
+    }
+    .lead {
+      font-size: 20px;
+    }
+
+BOX: Center Text
+  QUESTION: The text is stuck on the left. Center the title and the lead line using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target #title.
+    - Center the text.
+    - Do the same for .lead.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#title":
+      style="text-align: center;"
+    Element matching ".lead":
+      style="text-align: center;"
+
+============================================================
+LEVEL 3  -  Space & Shape
+============================================================
+
+BOX: Inner Padding
+  QUESTION: The text touches the edges. Add inner space to the panel and the badge using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #panel.
+    - Add 20px space inside.
+    - Target .badge.
+    - Add 6px space inside.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #panel {
+      padding: 20px;
+    }
+    .badge {
+      padding: 6px;
+    }
+
+BOX: Margin
+  QUESTION: The title and tagline are too close. Add space below both using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target #title.
+    - Add 18px space below.
+    - Target #tagline.
+    - Add 10px space below.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#title":
+      style="margin-bottom: 18px;"
+    Element matching "#tagline":
+      style="margin-bottom: 10px;"
+
+BOX: Rounded Shapes
+  QUESTION: The corners are square. Round the card and make the badge a pill using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #panel.
+    - Round the corners by 24px.
+    - Target .badge.
+    - Make it a pill.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #panel {
+      border-radius: 24px;
+    }
+    .badge {
+      border-radius: 999px;
+    }
+
+BOX: Vertical Margins
+  QUESTION: The card touches the top and bottom. Add space above and below it using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #panel.
+    - Add 24px space above.
+    - Add 24px space below.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #panel {
+      margin-top: 24px;
+      margin-bottom: 24px;
+    }
+
+BOX: Padding
+  QUESTION: The panel is cramped. Add inner space and round its corners using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #panel.
+    - Add 28px space inside.
+    - Round the corners by 24px.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #panel {
+      padding: 28px;
+      border-radius: 24px;
+    }
+
+BOX: Width & Height
+  QUESTION: The panel is too wide. Make it 320px wide and 180px tall using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target #panel.
+    - Make it 320px wide.
+    - Make it 180px tall.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#panel":
+      style="width: 320px; height: 180px;"
+
+============================================================
+LEVEL 4  -  Layout Lab
+============================================================
+
+BOX: Full Width
+  QUESTION: The panel is too narrow. Make it full width and 240px tall using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #panel.
+    - Make it full width.
+    - Make it 240px tall.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #panel {
+      width: 100%;
+      height: 240px;
+    }
+
+BOX: Fade Overlay
+  QUESTION: The dark overlay is too strong. Make it black at half strength using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target .overlay.
+    - Make the background black.
+    - Make it half see-through.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching ".overlay":
+      style="background-color: #000000; opacity: 0.5;"
+
+BOX: Flex Row
+  QUESTION: The chips are in a column. Put them in a row and center their text using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target #row.
+    - Put the items in a row.
+    - Target .chip.
+    - Center the text.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#row":
+      style="display: flex;"
+    Element matching ".chip":
+      style="text-align: center;"
+
+BOX: Flex & Pills
+  QUESTION: The chips are stacked. Put them in a row and make them pills using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #row.
+    - Put the items in a row.
+    - Target .chip.
+    - Make it a pill.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #row {
+      display: flex;
+    }
+    .chip {
+      border-radius: 999px;
+    }
+
+BOX: Centered Text
+  QUESTION: The text is on the left. Center the title and the lead line using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #title.
+    - Center the text.
+    - Do the same for .lead.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #title {
+      text-align: center;
+    }
+    .lead {
+      text-align: center;
+    }
+
+BOX: Right Align
+  QUESTION: The text is on the left. Push the title and the lead line to the right using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #title.
+    - Push the text to the right.
+    - Do the same for .lead.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #title {
+      text-align: right;
+    }
+    .lead {
+      text-align: right;
+    }
+
+============================================================
+LEVEL 5  -  Color Mixer
+============================================================
+
+BOX: Badge Colors
+  QUESTION: The badge looks dull. Make it red with white text using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #badge.
+    - Make the background red.
+    - Make the text white.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #badge {
+      background-color: #ff0000;
+      color: #ffffff;
+    }
+
+BOX: Two Tone
+  QUESTION: The text is one flat color. Make the title red and the lead navy using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #title.
+    - Make the text red.
+    - Target .lead.
+    - Make the text navy.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #title {
+      color: #ff0000;
+    }
+    .lead {
+      color: #000080;
+    }
+
+BOX: Dashed Border
+  QUESTION: The panel looks plain. Give it a dashed red border using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #panel.
+    - Make the edge dashed.
+    - Make the edge red.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #panel {
+      border-style: dashed;
+      border-color: #ff0000;
+    }
+
+BOX: Note Panel
+  QUESTION: The note is hard to see. Give it an orange background and brown text using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target .note.
+    - Make the background orange.
+    - Make the text brown.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching ".note":
+      style="background-color: #ffa500; color: #a52a2a;"
+
+BOX: Soft Panel
+  QUESTION: The panel looks blank. Give it a blue background and 20px rounded corners using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #panel.
+    - Make the background blue.
+    - Round the corners by 20px.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #panel {
+      background-color: #0000ff;
+      border-radius: 20px;
+    }
+
+BOX: White Card
+  QUESTION: The panel needs a reset. Make it white with 16px rounded corners using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target #panel.
+    - Make the background white.
+    - Round the corners by 16px.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching "#panel":
+      style="background-color: #ffffff; border-radius: 16px;"
+
+============================================================
+LEVEL 6  -  Final Vault
+============================================================
+
+BOX: Center & Shout
+  QUESTION: The finale looks flat. Center the stage and make the badge uppercase using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target .stage.
+    - Center the text.
+    - Target #badge.
+    - Make the text uppercase.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching ".stage":
+      style="text-align: center;"
+    Element matching "#badge":
+      style="text-transform: uppercase;"
+
+BOX: Stronger Lead
+  QUESTION: The lead line is too light. Make it semibold and 18px using Inline CSS.
+  STEPS:
+    - Use Inline CSS.
+    - Target .lead.
+    - Make the text semibold.
+    - Make the text 18px.
+  Add this as a style="" attribute in index.html  (INLINE CSS)
+  ANSWER:
+    Element matching ".lead":
+      style="font-weight: 600; font-size: 18px;"
+
+BOX: Card Style
+  QUESTION: The card looks plain. Give it an orange background and 24px rounded corners using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #panel.
+    - Make the background orange.
+    - Round the corners by 24px.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #panel {
+      background-color: #ffa500;
+      border-radius: 24px;
+    }
+
+BOX: Soft Stage
+  QUESTION: The stage is cramped. Add 40px space inside and 24px rounded corners using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target .stage.
+    - Add 40px space inside.
+    - Round the corners by 24px.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    .stage {
+      padding: 40px;
+      border-radius: 24px;
+    }
+
+BOX: Spaced Caps
+  QUESTION: The title is hard to read. Add space between its letters and make it uppercase using Internal CSS.
+  STEPS:
+    - Use Internal CSS.
+    - Target #title.
+    - Add 2px space between the letters.
+    - Make the text uppercase.
+  Type this inside a <style> ... </style> tag in index.html  (INTERNAL CSS)
+  ANSWER:
+    #title {
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+BOX: Title Style
+  QUESTION: The title needs to stand out. Make it red and 40px using External CSS.
+  STEPS:
+    - Use External CSS.
+    - Target #title.
+    - Make the text red.
+    - Make the text 40px.
+  Type this into styles.css  (EXTERNAL CSS)
+  ANSWER:
+    #title {
+      color: #ff0000;
+      font-size: 40px;
+    }
+
