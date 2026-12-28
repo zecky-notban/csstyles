@@ -108,3 +108,4 @@ every three solved tiles, plus a one-time 5 XP for opening the very first
 tile of the game. Every clue costs the same 20 XP.
 - Achievements are a separate badge collection on their own page. They never
 award XP.
+# csstyles
